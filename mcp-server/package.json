@@ -1,0 +1,23 @@
+{
+  "name": "whiskers-mcp-server",
+  "version": "0.1.0",
+  "description": "MCP server that bridges Claude Code to the Whiskers Godot plugin via WebSocket.",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "keywords": [
+    "mcp",
+    "godot",
+    "claude-code",
+    "cartoon",
+    "animation"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "ws": "^8.20.0"
+  }
+}
